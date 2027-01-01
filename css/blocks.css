@@ -978,3 +978,20 @@
   .js [data-reveal] { opacity: 1; transform: none; }
   [data-parallax] { transform: none !important; }
 }
+
+/* ---------- No-photo variants ---------- */
+.hero-bg {
+  background:
+    radial-gradient(120% 90% at 78% 18%, rgba(47, 124, 255, 0.24) 0%, rgba(6, 7, 10, 0) 55%),
+    linear-gradient(160deg, var(--coal) 0%, var(--ink) 62%);
+}
+.showcase.no-media {
+  min-height: 0;
+  background: linear-gradient(120deg, var(--coal) 0%, var(--ink) 58%, #0a1326 100%);
+}
+.showcase.no-media::after { display: none; }
+.zone-tile.no-media { min-height: 0; }
+.zone-tile.no-media::after { display: none; }
+.zone-feature.no-media { grid-template-columns: minmax(0, 1fr); }
+.split.split--single { grid-template-columns: minmax(0, 1fr); }
+.split.split--single .split-copy { max-width: 820px; }

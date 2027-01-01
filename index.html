@@ -10,7 +10,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="assets/img/hero.webp">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/blocks.css">
 </head>
@@ -41,9 +40,7 @@
 
 <main id="main">
   <section class="hero">
-    <div class="hero-bg">
-      <img src="assets/img/hero.webp" alt="Игровой зал компьютерного клуба Intrax" width="1392" height="752" fetchpriority="high" data-parallax="24">
-    </div>
+    <div class="hero-bg"></div>
     <div class="container hero-inner">
       <div class="hero-eyebrow"><span class="dot"></span> Компьютерный клуб · Талдыкорган</div>
       <h1 class="hero-title">Играй<br>на <span class="stroke">максимуме</span></h1>
@@ -89,10 +86,7 @@
         <p class="lead" data-reveal style="--d: 120ms">Отдельные залы для сквадов и уютные зоны на двоих или троих.</p>
       </div>
       <div class="formats">
-        <article class="zone-feature" data-reveal>
-          <figure class="figure">
-            <img src="assets/img/bootcamp.webp" alt="Зал Bootcamp компьютерного клуба Intrax" width="1000" height="743" loading="lazy">
-          </figure>
+        <article class="zone-feature no-media" data-reveal>
           <div class="zone-body">
             <span class="zone-tag">01 — Bootcamp</span>
             <h3>Bootcamp</h3>
@@ -105,8 +99,7 @@
             <a href="zones.html#bootcamp" class="link-arrow">Смотреть зал <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a>
           </div>
         </article>
-        <article class="zone-tile" data-reveal>
-          <img src="assets/img/duo.webp" alt="Зона Duo в клубе Intrax" width="1000" height="743" loading="lazy">
+        <article class="zone-tile no-media" data-reveal>
           <div class="zone-body">
             <span class="zone-tag">02 — Duo</span>
             <h3>Duo</h3>
@@ -114,8 +107,7 @@
             <a href="zones.html#duo" class="link-arrow">Смотреть зону <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a>
           </div>
         </article>
-        <article class="zone-tile" data-reveal style="--d: 120ms">
-          <img src="assets/img/trio.webp" alt="Зона Trio в клубе Intrax" width="1000" height="743" loading="lazy">
+        <article class="zone-tile no-media" data-reveal style="--d: 120ms">
           <div class="zone-body">
             <span class="zone-tag">03 — Trio</span>
             <h3>Trio</h3>
@@ -160,8 +152,7 @@
     </div>
   </section>
 
-  <section class="showcase">
-    <img src="assets/img/gear.webp" alt="Игровое место Intrax: монитор ASUS, клавиатура, мышь и системный блок" width="1000" height="743" loading="lazy" data-parallax="32">
+  <section class="showcase no-media">
     <div class="container showcase-inner">
       <span class="kicker">Железо</span>
       <h2>280/310 Гц.<br>Каждый кадр <span class="stroke">важен</span></h2>
@@ -207,9 +198,7 @@
   </section>
 
   <section class="cta">
-    <div class="cta-bg">
-      <img src="assets/img/lounge.webp" alt="" width="1200" height="648" loading="lazy" data-parallax="22">
-    </div>
+    <div class="cta-bg"></div>
     <div class="container cta-inner">
       <div data-reveal>
         <span class="kicker">Бронирование</span>
