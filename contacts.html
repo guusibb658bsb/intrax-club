@@ -5,104 +5,99 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Контакты — Intrax | ул. Акын Сара, 122а, Талдыкорган</title>
   <meta name="description" content="Контакты компьютерного клуба Intrax: ул. Акын Сара, 122а, Талдыкорган. Телефон и WhatsApp +7 747 628 77 08, Instagram @intrax.tdk. Круглосуточно.">
+  <meta name="theme-color" content="#06070a">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/blocks.css">
 </head>
 <body>
+<a class="skip" href="#main">К содержанию</a>
+
 <header class="site-header">
   <div class="container header-inner">
-    <a href="index.html" class="logo">INTRAX<span>.</span></a>
-    <nav class="nav">
+    <a href="index.html" class="brand" aria-label="Intrax — на главную">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="5" height="20" fill="currentColor"/><path d="M16.5 6.5 27.5 25.5M27.5 6.5 16.5 25.5" fill="none" stroke="#2f7cff" stroke-width="5"/></svg>
+      <span class="brand-text">INTRAX<small>CLUB · TDK</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Главное меню">
       <a href="index.html">Главная</a>
       <a href="about.html">О клубе</a>
       <a href="zones.html">Залы и железо</a>
       <a href="prices.html">Цены</a>
       <a href="contacts.html" class="active">Контакты</a>
-      <a href="https://wa.me/77476287708" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Забронировать</a>
+      <a href="https://wa.me/77476287708" class="btn btn-primary btn-sm nav-book" target="_blank" rel="noopener">Забронировать</a>
     </nav>
-    <div class="header-cta">
+    <div class="header-actions">
+      <a href="tel:+77476287708" class="header-phone">+7 747 628 77 08</a>
       <a href="https://wa.me/77476287708" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Забронировать</a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     </div>
-    <button class="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
 
-<main>
-  <section class="page-hero">
-    <div class="container">
-      <div class="eyebrow"><span class="dot"></span> Контакты</div>
-      <h1>Найдите нас <span class="grad">за пять минут</span></h1>
+<main id="main">
+  <section class="page-hero page-hero--split">
+    <div class="container ph-grid">
+      <div>
+        <span class="kicker">Контакты</span>
+        <h1>Найдите нас <span class="stroke">за пять минут</span></h1>
+      </div>
       <p class="lead">Клуб находится в центре Талдыкоргана. Работает круглосуточно. Напишите или позвоните — ответим и подскажем свободные места.</p>
     </div>
   </section>
 
-  <section class="section" style="padding-top: 30px;">
-    <div class="container contact-grid">
-      <div class="card reveal" style="padding: 10px 26px;">
-        <div class="contact-item">
-          <div class="icon">📍</div>
-          <div>
-            <b>Адрес</b>
-            <span>ул. Акын Сара, 122а, Талдыкорган</span>
-          </div>
+  <section class="section">
+    <div class="container contact-split">
+      <div class="contact-list" data-reveal>
+        <div class="c-row">
+          <div class="c-ico"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#pin"></use></svg></div>
+          <div><b>Адрес</b><span class="val">ул. Акын Сара, 122а, Талдыкорган</span></div>
         </div>
-        <div class="contact-item">
-          <div class="icon">🕒</div>
-          <div>
-            <b>Режим работы</b>
-            <span>Круглосуточно, без выходных (24/7)</span>
-          </div>
+        <div class="c-row">
+          <div class="c-ico"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#clock"></use></svg></div>
+          <div><b>Режим работы</b><span class="val">Круглосуточно, без выходных (24/7)</span></div>
         </div>
-        <div class="contact-item">
-          <div class="icon">📞</div>
-          <div>
-            <b>Телефон</b>
-            <a href="tel:+77476287708">+7 747 628 77 08</a>
-          </div>
+        <div class="c-row">
+          <div class="c-ico"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#phone"></use></svg></div>
+          <div><b>Телефон</b><a href="tel:+77476287708">+7 747 628 77 08</a></div>
         </div>
-        <div class="contact-item">
-          <div class="icon">💬</div>
-          <div>
-            <b>WhatsApp</b>
-            <a href="https://wa.me/77476287708" target="_blank" rel="noopener">Написать в WhatsApp</a>
-          </div>
+        <div class="c-row">
+          <div class="c-ico"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#chat"></use></svg></div>
+          <div><b>WhatsApp</b><a href="https://wa.me/77476287708" target="_blank" rel="noopener">Написать в WhatsApp</a></div>
         </div>
-        <div class="contact-item">
-          <div class="icon">📸</div>
-          <div>
-            <b>Instagram</b>
-            <a href="https://instagram.com/intrax.tdk" target="_blank" rel="noopener">@intrax.tdk</a>
-          </div>
+        <div class="c-row">
+          <div class="c-ico"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#instagram"></use></svg></div>
+          <div><b>Instagram</b><a href="https://instagram.com/intrax.tdk" target="_blank" rel="noopener">@intrax.tdk</a></div>
         </div>
-        <div class="contact-item">
-          <div class="icon">🗺️</div>
-          <div>
-            <b>2ГИС</b>
-            <a href="https://2gis.kz/almaty/firm/70000001119420293" target="_blank" rel="noopener">Intrax на карте 2ГИС</a>
-          </div>
+        <div class="c-row">
+          <div class="c-ico"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#map"></use></svg></div>
+          <div><b>2ГИС</b><a href="https://2gis.kz/almaty/firm/70000001119420293" target="_blank" rel="noopener">Intrax на карте 2ГИС</a></div>
         </div>
       </div>
-      <div class="map-wrap reveal">
-        <iframe title="Intrax на карте" loading="lazy" src="https://2gis.kz/almaty/firm/70000001119420293/tab/geo?utm_source=site" allowfullscreen></iframe>
+      <div class="map" data-reveal style="--d: 120ms">
+        <iframe title="Intrax на карте 2ГИС" loading="lazy" src="https://2gis.kz/almaty/firm/70000001119420293/tab/geo?utm_source=site" allowfullscreen></iframe>
       </div>
     </div>
   </section>
 
-  <section class="section" style="padding-top: 10px;">
+  <section class="section section--flush-top">
     <div class="container">
-      <div class="grid-3">
-        <a class="card reveal" href="https://wa.me/77476287708" target="_blank" rel="noopener" style="display:block;">
-          <div class="icon">💬</div>
+      <div class="links-row">
+        <a class="link-card" href="https://wa.me/77476287708" target="_blank" rel="noopener" data-reveal>
+          <div class="top"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#chat"></use></svg><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></div>
           <h3>Бронь в WhatsApp</h3>
           <p>Напишите дату, время и число гостей — мы подтвердим бронь.</p>
         </a>
-        <a class="card reveal" href="https://instagram.com/intrax.tdk" target="_blank" rel="noopener" style="display:block;">
-          <div class="icon">📸</div>
+        <a class="link-card" href="https://instagram.com/intrax.tdk" target="_blank" rel="noopener" data-reveal style="--d: 100ms">
+          <div class="top"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#instagram"></use></svg><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></div>
           <h3>Instagram клуба</h3>
           <p>Фото залов, новости, скидки и актуальный прайс на месяц.</p>
         </a>
-        <a class="card reveal" href="https://2gis.kz/almaty/firm/70000001119420293" target="_blank" rel="noopener" style="display:block;">
-          <div class="icon">⭐</div>
+        <a class="link-card" href="https://2gis.kz/almaty/firm/70000001119420293" target="_blank" rel="noopener" data-reveal style="--d: 180ms">
+          <div class="top"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#pin"></use></svg><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></div>
           <h3>Отзывы в 2ГИС</h3>
           <p>Оценка гостей 4.7 из 5. Почитайте отзывы и оставьте свой.</p>
         </a>
@@ -110,47 +105,65 @@
     </div>
   </section>
 
-  <section class="section" style="padding-top: 10px;">
-    <div class="container">
-      <div class="banner reveal">
-        <div>
-          <h2>Ждём вас в Intrax</h2>
-          <p>Приходите в любое время — клуб открыт круглосуточно. Для компании лучше заранее написать в WhatsApp.</p>
-        </div>
-        <a href="https://wa.me/77476287708" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Написать в WhatsApp</a>
+  <section class="cta">
+    <div class="cta-bg">
+      <img src="assets/img/lounge.webp" alt="" width="1200" height="648" loading="lazy" data-parallax="22">
+    </div>
+    <div class="container cta-inner">
+      <div data-reveal>
+        <span class="kicker">Ждём вас</span>
+        <h2>Ждём вас<br>в Intrax</h2>
+        <p>Приходите в любое время — клуб открыт круглосуточно. Для компании лучше заранее написать в WhatsApp.</p>
+      </div>
+      <div class="cta-actions" data-reveal style="--d: 120ms">
+        <a href="https://wa.me/77476287708" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Написать в WhatsApp <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a>
+        <a href="tel:+77476287708" class="btn btn-ghost btn-lg">Позвонить</a>
       </div>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <a href="index.html" class="logo" style="margin-bottom: 14px;">INTRAX<span>.</span></a>
-        <p>Компьютерный клуб в Талдыкоргане. Мощное железо, пять залов Bootcamp, зоны Duo и Trio. Работаем круглосуточно.</p>
-      </div>
-      <div>
-        <h4>Разделы</h4>
-        <a href="about.html">О клубе</a>
-        <a href="zones.html">Залы и железо</a>
-        <a href="prices.html">Цены</a>
-        <a href="contacts.html">Контакты</a>
-      </div>
-      <div>
-        <h4>Контакты</h4>
-        <a href="https://wa.me/77476287708" target="_blank" rel="noopener">+7 747 628 77 08</a>
-        <a href="https://instagram.com/intrax.tdk" target="_blank" rel="noopener">Instagram @intrax.tdk</a>
-        <span>ул. Акын Сара, 122а, Талдыкорган</span>
-        <span>Круглосуточно, 24/7</span>
-      </div>
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a href="index.html" class="brand" aria-label="Intrax — на главную">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="5" height="20" fill="currentColor"/><path d="M16.5 6.5 27.5 25.5M27.5 6.5 16.5 25.5" fill="none" stroke="#2f7cff" stroke-width="5"/></svg>
+        <span class="brand-text">INTRAX<small>CLUB · TDK</small></span>
+      </a>
+      <p>Компьютерный клуб в Талдыкоргане. Мощное железо, пять залов Bootcamp, зоны Duo и Trio. Работаем круглосуточно.</p>
     </div>
-    <div class="footer-bottom">
-      <span>© <span data-year>2027</span> Intrax. Компьютерный клуб, Талдыкорган.</span>
-      <span>Сделано с любовью к играм 🎮</span>
+    <div class="footer-col">
+      <h4>Разделы</h4>
+      <a href="about.html">О клубе</a>
+      <a href="zones.html">Залы и железо</a>
+      <a href="prices.html">Цены</a>
+      <a href="contacts.html">Контакты</a>
+    </div>
+    <div class="footer-col">
+      <h4>Контакты</h4>
+      <a href="tel:+77476287708" class="strong">+7 747 628 77 08</a>
+      <a href="https://wa.me/77476287708" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://instagram.com/intrax.tdk" target="_blank" rel="noopener">Instagram @intrax.tdk</a>
+      <a href="https://2gis.kz/almaty/firm/70000001119420293" target="_blank" rel="noopener">Intrax в 2ГИС</a>
+    </div>
+    <div class="footer-col">
+      <h4>Адрес и режим</h4>
+      <span>ул. Акын Сара, 122а</span>
+      <span>Талдыкорган</span>
+      <span class="strong">Круглосуточно, 24/7</span>
     </div>
   </div>
+  <div class="footer-mark" aria-hidden="true">INTRAX</div>
+  <div class="container footer-bottom">
+    <span>© <span data-year>2027</span> Intrax Club · Талдыкорган</span>
+    <span>Акын Сара, 122а · 24/7</span>
+  </div>
 </footer>
+
+<div class="mobile-bar">
+  <a href="https://wa.me/77476287708" class="btn btn-primary" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="tel:+77476287708" class="btn btn-ghost">Позвонить</a>
+</div>
 <script src="js/main.js"></script>
 </body>
 </html>
