@@ -3,177 +3,221 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Залы и железо — Intrax | Ryzen 9600X, ASUS 280/310 Гц</title>
-  <meta name="description" content="Залы Intrax: 5 залов Bootcamp, зоны Duo и Trio. Характеристики ПК: Ryzen 9600X, мониторы ASUS 280/310 Гц, свежая периферия.">
+  <title>Залы и железо — Intrax | Bootcamp, Duo, Trio, Ryzen 5 9600X, ASUS 280/310 Гц</title>
+  <meta name="description" content="Залы Intrax: 5 залов Bootcamp, зоны Duo и Trio. Характеристики ПК: Ryzen 5 9600X, мониторы ASUS 280/310 Гц, игровая периферия. Круглосуточно.">
+  <meta name="theme-color" content="#06070a">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/blocks.css">
 </head>
 <body>
+<a class="skip" href="#main">К содержанию</a>
+
 <header class="site-header">
   <div class="container header-inner">
-    <a href="index.html" class="logo">INTRAX<span>.</span></a>
-    <nav class="nav">
+    <a href="index.html" class="brand" aria-label="Intrax — на главную">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="5" height="20" fill="currentColor"/><path d="M16.5 6.5 27.5 25.5M27.5 6.5 16.5 25.5" fill="none" stroke="#2f7cff" stroke-width="5"/></svg>
+      <span class="brand-text">INTRAX<small>CLUB · TDK</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Главное меню">
       <a href="index.html">Главная</a>
       <a href="about.html">О клубе</a>
       <a href="zones.html" class="active">Залы и железо</a>
       <a href="prices.html">Цены</a>
       <a href="contacts.html">Контакты</a>
-      <a href="https://wa.me/77476287708" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Забронировать</a>
+      <a href="https://wa.me/77476287708" class="btn btn-primary btn-sm nav-book" target="_blank" rel="noopener">Забронировать</a>
     </nav>
-    <div class="header-cta">
+    <div class="header-actions">
+      <a href="tel:+77476287708" class="header-phone">+7 747 628 77 08</a>
       <a href="https://wa.me/77476287708" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Забронировать</a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     </div>
-    <button class="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
 
-<main>
-  <section class="page-hero">
-    <div class="container">
-      <div class="eyebrow"><span class="dot"></span> Залы и железо</div>
-      <h1>Залы, где <span class="grad">не лагает</span></h1>
-      <p class="lead">Пять залов Bootcamp, зоны Duo и Trio. Везде одинаково мощное железо и мониторы ASUS 280/310 Гц.</p>
+<main id="main">
+  <section class="page-hero page-hero--split">
+    <div class="container ph-grid">
+      <div>
+        <span class="kicker">Залы и железо</span>
+        <h1>Залы, где <span class="stroke">не лагает</span></h1>
+      </div>
+      <p class="lead">Пять залов Bootcamp, зоны Duo и Trio. Везде одинаково мощное железо и мониторы ASUS с частотой 280/310 Гц.</p>
     </div>
   </section>
 
-  <section class="section" style="padding-top: 30px;">
-    <div class="container grid-2" style="gap: 44px; align-items: center;">
-      <div class="reveal">
-        <div class="section-label">Характеристики</div>
-        <h2>Железо <span class="accent">Intrax</span></h2>
+  <section class="section section--tight" id="bootcamp">
+    <div class="container">
+      <div class="s-head">
+        <div data-reveal>
+          <span class="kicker">01 — Bootcamp</span>
+          <h2 class="display">Закрытые залы<br>для <span class="hl">команды</span></h2>
+        </div>
+        <p class="lead" data-reveal style="--d: 120ms">Пять залов Bootcamp: для сквадов, тренировок и турниров. Можно громко общаться и играть слаженно.</p>
+      </div>
+    </div>
+    <div class="zone-hero" data-reveal>
+      <figure class="figure">
+        <img src="assets/img/bootcamp.webp" alt="Зал Bootcamp в клубе Intrax: ряд игровых мест" width="1000" height="743" loading="lazy" data-parallax="24">
+        <figcaption>
+          <span class="zone-tag">Bootcamp</span>
+          <strong>Пять отдельных залов</strong>
+          <span>Закрытая комната, где вас никто не отвлекает. Комфортно для долгих игровых сессий.</span>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="container">
+      <div class="stats stats--3" data-reveal>
+        <div class="stat"><b>5</b><span>залов Bootcamp</span></div>
+        <div class="stat"><b>Сквады</b><span>тренировки и турниры</span></div>
+        <div class="stat"><b>Ryzen 5 9600X</b><span>на каждом ПК</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="zone-panel" id="duo">
+    <div class="section">
+      <div class="container split">
+        <figure class="figure" data-reveal>
+          <img src="assets/img/duo.webp" alt="Зона Duo в клубе Intrax: два игровых места рядом" width="1000" height="743" loading="lazy" data-parallax="20">
+        </figure>
+        <div class="split-copy" data-reveal style="--d: 120ms">
+          <span class="kicker">02 — Duo</span>
+          <h2 class="display">Дуэт <span class="hl">рядом</span></h2>
+          <p>Два места рядом для двоих. Удобно, когда хочется поиграть с другом или провести время вдвоём.</p>
+          <ul class="zone-specs">
+            <li><span>Мест</span><span>2 рядом</span></li>
+            <li><span>Мониторы</span><span>ASUS 280/310 Гц</span></li>
+            <li><span>Процессор</span><span>Ryzen 5 9600X</span></li>
+            <li><span>Посадка</span><span>Игровые кресла</span></li>
+          </ul>
+          <a href="https://wa.me/77476287708" class="btn btn-primary" target="_blank" rel="noopener">Забронировать Duo <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="trio">
+    <div class="container split">
+      <div class="split-copy" data-reveal>
+        <span class="kicker">03 — Trio</span>
+        <h2 class="display">Команда <span class="hl">из трёх</span></h2>
+        <p>Три места в одном пространстве. Соберите мини-команду и займите зону целиком — удобно для кооперативных игр.</p>
+        <ul class="zone-specs">
+          <li><span>Мест</span><span>3 рядом</span></li>
+          <li><span>Для кого</span><span>Кооператив и мини-команды</span></li>
+          <li><span>Периферия</span><span>Свежие клавиатуры, мыши, наушники</span></li>
+        </ul>
+        <a href="https://wa.me/77476287708" class="btn btn-primary" target="_blank" rel="noopener">Забронировать Trio <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a>
+      </div>
+      <figure class="figure" data-reveal style="--d: 120ms">
+        <img src="assets/img/trio.webp" alt="Зона Trio в клубе Intrax: три игровых места" width="1000" height="743" loading="lazy" data-parallax="20">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--panel" id="hardware">
+    <div class="container split">
+      <div class="split-copy" data-reveal>
+        <span class="kicker">Железо</span>
+        <h2 class="display">Характеристики<br><span class="hl">Intrax</span></h2>
         <p>Каждое игровое место собрано для стабильного FPS и мгновенного отклика. Компьютеры тянут современные онлайн-игры и шутеры на высоких настройках.</p>
-        <div class="table-wrap" style="margin-top: 20px;">
-          <table class="specs">
-            <tr><th>Процессор</th><td>AMD Ryzen 5 9600X</td></tr>
-            <tr><th>Монитор</th><td>ASUS 280 / 310 Гц</td></tr>
-            <tr><th>Периферия</th><td>Игровые клавиатуры, мыши, наушники</td></tr>
-            <tr><th>Посадка</th><td>Комфортные игровые кресла</td></tr>
-            <tr><th>Режим работы</th><td>Круглосуточно, 24/7</td></tr>
-          </table>
+        <ul class="specs">
+          <li><span>Процессор</span><span>AMD Ryzen 5 9600X</span></li>
+          <li><span>Монитор</span><span>ASUS 280 / 310 Гц</span></li>
+          <li><span>Периферия</span><span>Игровые клавиатуры, мыши, наушники</span></li>
+          <li><span>Посадка</span><span>Комфортные игровые кресла</span></li>
+          <li><span>Режим работы</span><span>Круглосуточно, 24/7</span></li>
+        </ul>
+        <p class="small specs-note">Точную конфигурацию по залам уточняйте у администратора.</p>
+        <a href="https://wa.me/77476287708" class="link-arrow" target="_blank" rel="noopener">Узнать свободный зал <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a>
+      </div>
+      <figure class="figure" data-reveal style="--d: 120ms">
+        <img src="assets/img/gear.webp" alt="Игровое место Intrax: монитор ASUS, механическая клавиатура, мышь и системный блок" width="1000" height="743" loading="lazy" data-parallax="20">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="s-head">
+        <div data-reveal>
+          <span class="kicker">Во что играем</span>
+          <h2 class="display">Популярные <span class="hl">игры</span></h2>
         </div>
-        <p class="muted" style="font-size: 0.85rem; margin-top: 12px;">Точную конфигурацию по залам уточняйте у администратора.</p>
+        <p class="lead" data-reveal style="--d: 120ms">Онлайн-шутеры, MOBA, королевские битвы и открытые миры.</p>
       </div>
-      <div class="reveal">
-        <img src="assets/img/pc.svg" alt="Игровое место Intrax: монитор, клавиатура и мышь" style="border-radius: 24px; border: 1px solid rgba(255,255,255,0.12); width: 100%; height: auto;">
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top: 20px;">
-    <div class="container">
-      <div class="section-head">
-        <div class="section-label">Зоны</div>
-        <h2>Выбери <span class="accent">зал</span></h2>
-      </div>
-      <div class="grid-3">
-        <article class="zone-card reveal">
-          <div class="thumb">
-            <img src="assets/img/bootcamp.svg" alt="Bootcamp">
-            <span class="zone-tag">5 залов</span>
-          </div>
-          <div class="zone-body">
-            <h3>Bootcamp</h3>
-            <p>Отдельные залы для команды. Закрытая комната, где можно громко общаться и играть слаженно.</p>
-            <ul>
-              <li>5 залов Bootcamp</li>
-              <li>Для сквадов, тренировок и турниров</li>
-              <li>Комфортно для долгих сессий</li>
-            </ul>
-            <a href="https://wa.me/77476287708" class="btn btn-ghost btn-sm" target="_blank" rel="noopener">Узнать свободный зал</a>
-          </div>
-        </article>
-        <article class="zone-card reveal">
-          <div class="thumb">
-            <img src="assets/img/duo.svg" alt="Зона Duo">
-            <span class="zone-tag">2 места</span>
-          </div>
-          <div class="zone-body">
-            <h3>Duo</h3>
-            <p>Места рядом для двоих. Удобно, когда хочется поиграть с другом или провести время вдвоём.</p>
-            <ul>
-              <li>Два ПК рядом</li>
-              <li>Мониторы ASUS 280/310 Гц</li>
-              <li>Ryzen 9600X</li>
-            </ul>
-            <a href="https://wa.me/77476287708" class="btn btn-ghost btn-sm" target="_blank" rel="noopener">Забронировать Duo</a>
-          </div>
-        </article>
-        <article class="zone-card reveal">
-          <div class="thumb">
-            <img src="assets/img/trio.svg" alt="Зона Trio">
-            <span class="zone-tag">3 места</span>
-          </div>
-          <div class="zone-body">
-            <h3>Trio</h3>
-            <p>Три места в одном пространстве. Соберите мини-команду и займите зону целиком.</p>
-            <ul>
-              <li>Три ПК рядом</li>
-              <li>Подходит для кооперативных игр</li>
-              <li>Свежая периферия</li>
-            </ul>
-            <a href="https://wa.me/77476287708" class="btn btn-ghost btn-sm" target="_blank" rel="noopener">Забронировать Trio</a>
-          </div>
-        </article>
+      <div class="games" data-reveal>
+        <div class="game"><b>CS2</b><span>Шутеры требуют отклика — 310 Гц и мощный ПК решают</span></div>
+        <div class="game"><b>Dota 2</b><span>Стабильный кадр даже в замесах на пятерых</span></div>
+        <div class="game"><b>PUBG / Fortnite</b><span>Королевская битва без просадок FPS</span></div>
+        <div class="game"><b>GTA V / Racing</b><span>Открытые миры и гонки с комфортной картинкой</span></div>
       </div>
     </div>
   </section>
 
-  <section class="section" style="padding-top: 20px;">
-    <div class="container">
-      <div class="section-head">
-        <div class="section-label">Во что играем</div>
-        <h2>Популярные <span class="accent">игры</span></h2>
-      </div>
-      <div class="grid-4">
-        <div class="card reveal"><div class="icon">🎯</div><h3>CS2</h3><p>Шутеры требуют отклика — 310 Гц и мощный ПК решают.</p></div>
-        <div class="card reveal"><div class="icon">⚔️</div><h3>Dota 2</h3><p>Стабильный кадр даже в замесах на пятерых.</p></div>
-        <div class="card reveal"><div class="icon">🪂</div><h3>PUBG / Fortnite</h3><p>Королевская битва без просадок FPS.</p></div>
-        <div class="card reveal"><div class="icon">🚗</div><h3>GTA V / Racing</h3><p>Открытые миры и гонки с комфортной картинкой.</p></div>
-      </div>
+  <section class="cta">
+    <div class="cta-bg">
+      <img src="assets/img/trio.webp" alt="" width="1000" height="743" loading="lazy" data-parallax="22">
     </div>
-  </section>
-
-  <section class="section" style="padding-top: 20px;">
-    <div class="container">
-      <div class="banner reveal">
-        <div>
-          <h2>Не знаете, какой зал выбрать?</h2>
-          <p>Напишите в WhatsApp. Подскажем, где есть свободные места, и поможем с бронью.</p>
-        </div>
-        <a href="https://wa.me/77476287708" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Написать в WhatsApp</a>
+    <div class="container cta-inner">
+      <div data-reveal>
+        <span class="kicker">Помощь с выбором</span>
+        <h2>Не знаете,<br>какой зал выбрать?</h2>
+        <p>Напишите в WhatsApp. Подскажем, где есть свободные места, и поможем с бронью.</p>
+      </div>
+      <div class="cta-actions" data-reveal style="--d: 120ms">
+        <a href="https://wa.me/77476287708" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Написать в WhatsApp <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a>
+        <a href="prices.html" class="btn btn-ghost btn-lg">Посмотреть тарифы</a>
       </div>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <a href="index.html" class="logo" style="margin-bottom: 14px;">INTRAX<span>.</span></a>
-        <p>Компьютерный клуб в Талдыкоргане. Мощное железо, пять залов Bootcamp, зоны Duo и Trio. Работаем круглосуточно.</p>
-      </div>
-      <div>
-        <h4>Разделы</h4>
-        <a href="about.html">О клубе</a>
-        <a href="zones.html">Залы и железо</a>
-        <a href="prices.html">Цены</a>
-        <a href="contacts.html">Контакты</a>
-      </div>
-      <div>
-        <h4>Контакты</h4>
-        <a href="https://wa.me/77476287708" target="_blank" rel="noopener">+7 747 628 77 08</a>
-        <a href="https://instagram.com/intrax.tdk" target="_blank" rel="noopener">Instagram @intrax.tdk</a>
-        <span>ул. Акын Сара, 122а, Талдыкорган</span>
-        <span>Круглосуточно, 24/7</span>
-      </div>
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a href="index.html" class="brand" aria-label="Intrax — на главную">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="5" height="20" fill="currentColor"/><path d="M16.5 6.5 27.5 25.5M27.5 6.5 16.5 25.5" fill="none" stroke="#2f7cff" stroke-width="5"/></svg>
+        <span class="brand-text">INTRAX<small>CLUB · TDK</small></span>
+      </a>
+      <p>Компьютерный клуб в Талдыкоргане. Мощное железо, пять залов Bootcamp, зоны Duo и Trio. Работаем круглосуточно.</p>
     </div>
-    <div class="footer-bottom">
-      <span>© <span data-year>2027</span> Intrax. Компьютерный клуб, Талдыкорган.</span>
-      <span>Сделано с любовью к играм 🎮</span>
+    <div class="footer-col">
+      <h4>Разделы</h4>
+      <a href="about.html">О клубе</a>
+      <a href="zones.html">Залы и железо</a>
+      <a href="prices.html">Цены</a>
+      <a href="contacts.html">Контакты</a>
+    </div>
+    <div class="footer-col">
+      <h4>Контакты</h4>
+      <a href="tel:+77476287708" class="strong">+7 747 628 77 08</a>
+      <a href="https://wa.me/77476287708" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://instagram.com/intrax.tdk" target="_blank" rel="noopener">Instagram @intrax.tdk</a>
+      <a href="https://2gis.kz/almaty/firm/70000001119420293" target="_blank" rel="noopener">Intrax в 2ГИС</a>
+    </div>
+    <div class="footer-col">
+      <h4>Адрес и режим</h4>
+      <span>ул. Акын Сара, 122а</span>
+      <span>Талдыкорган</span>
+      <span class="strong">Круглосуточно, 24/7</span>
     </div>
   </div>
+  <div class="footer-mark" aria-hidden="true">INTRAX</div>
+  <div class="container footer-bottom">
+    <span>© <span data-year>2027</span> Intrax Club · Талдыкорган</span>
+    <span>Акын Сара, 122а · 24/7</span>
+  </div>
 </footer>
+
+<div class="mobile-bar">
+  <a href="https://wa.me/77476287708" class="btn btn-primary" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="tel:+77476287708" class="btn btn-ghost">Позвонить</a>
+</div>
 <script src="js/main.js"></script>
 </body>
 </html>
