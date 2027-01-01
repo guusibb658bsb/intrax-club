@@ -4,217 +4,267 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Intrax — компьютерный клуб в Талдыкоргане</title>
-  <meta name="description" content="Intrax — компьютерный клуб в Талдыкоргане: 5 залов Bootcamp, зоны Duo и Trio, ПК на Ryzen 9600X, мониторы ASUS 280/310 Гц. Работаем круглосуточно. Ул. Акын Сара, 122а.">
+  <meta name="description" content="Intrax — компьютерный клуб в Талдыкоргане: 5 залов Bootcamp, зоны Duo и Trio, ПК на Ryzen 5 9600X, мониторы ASUS 280/310 Гц. Работаем круглосуточно. Ул. Акын Сара, 122а.">
+  <meta name="theme-color" content="#06070a">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero.webp">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/blocks.css">
 </head>
 <body>
+<a class="skip" href="#main">К содержанию</a>
+
 <header class="site-header">
   <div class="container header-inner">
-    <a href="index.html" class="logo">INTRAX<span>.</span></a>
-    <nav class="nav" id="nav">
+    <a href="index.html" class="brand" aria-label="Intrax — на главную">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="5" height="20" fill="currentColor"/><path d="M16.5 6.5 27.5 25.5M27.5 6.5 16.5 25.5" fill="none" stroke="#2f7cff" stroke-width="5"/></svg>
+      <span class="brand-text">INTRAX<small>CLUB · TDK</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Главное меню">
       <a href="index.html" class="active">Главная</a>
       <a href="about.html">О клубе</a>
       <a href="zones.html">Залы и железо</a>
       <a href="prices.html">Цены</a>
       <a href="contacts.html">Контакты</a>
-      <a href="https://wa.me/77476287708" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Забронировать</a>
+      <a href="https://wa.me/77476287708" class="btn btn-primary btn-sm nav-book" target="_blank" rel="noopener">Забронировать</a>
     </nav>
-    <div class="header-cta">
+    <div class="header-actions">
+      <a href="tel:+77476287708" class="header-phone">+7 747 628 77 08</a>
       <a href="https://wa.me/77476287708" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Забронировать</a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     </div>
-    <button class="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
 
-<main>
+<main id="main">
   <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <div class="eyebrow"><span class="dot"></span> Круглосуточно · Талдыкорган</div>
-        <h1>Играй на <span class="grad">максимуме</span></h1>
-        <p class="lead">Intrax — компьютерный клуб нового уровня. Мощные ПК на Ryzen 9600X, мониторы ASUS 280/310 Гц, пять залов Bootcamp и отдельные зоны Duo и Trio. Приходи один или с командой.</p>
-        <div class="hero-actions">
-          <a href="https://wa.me/77476287708" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Забронировать место</a>
-          <a href="zones.html" class="btn btn-ghost btn-lg">Смотреть залы</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat"><b>5</b><span>залов Bootcamp</span></div>
-          <div class="stat"><b>280/310</b><span>Гц ASUS</span></div>
-          <div class="stat"><b>24/7</b><span>работаем всегда</span></div>
-          <div class="stat"><b>4.7★</b><span>оценка гостей</span></div>
-        </div>
+    <div class="hero-bg">
+      <img src="assets/img/hero.webp" alt="Игровой зал компьютерного клуба Intrax" width="1392" height="752" fetchpriority="high" data-parallax="24">
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-eyebrow"><span class="dot"></span> Компьютерный клуб · Талдыкорган</div>
+      <h1 class="hero-title">Играй<br>на <span class="stroke">максимуме</span></h1>
+      <p class="hero-sub">Intrax — пространство для тех, кто играет всерьёз. Пять залов Bootcamp, зоны Duo и Trio, компьютеры на Ryzen 5 9600X и мониторы ASUS 280/310 Гц.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/77476287708" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Забронировать место <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a>
+        <a href="about.html" class="btn btn-ghost btn-lg">Исследовать клуб</a>
       </div>
-      <div class="hero-visual">
-        <img src="assets/img/hero.svg" alt="Игровой зал компьютерного клуба Intrax">
-        <div class="hero-badge">
-          <span class="icon">📍</span>
-          <div>
-            <b>ул. Акын Сара, 122а</b>
-            <small>Талдыкорган · вход со стороны улицы</small>
-          </div>
+    </div>
+    <div class="hero-bar">
+      <div class="container">
+        <div class="hero-facts">
+          <div class="hero-fact hero-fact--status"><b><span class="live"></span> Открыто 24/7</b><span>Без выходных</span></div>
+          <div class="hero-fact"><b>ул. Акын Сара, 122а</b><span>Талдыкорган</span></div>
+          <div class="hero-fact"><b>5 залов Bootcamp</b><span>Зоны Duo и Trio</span></div>
+          <div class="hero-fact"><b>4.7 / 5 в 2ГИС</b><span>Оценка гостей</span></div>
         </div>
       </div>
     </div>
   </section>
 
   <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <div class="section-label">Почему Intrax</div>
-        <h2>Всё для игры <span class="accent">без компромиссов</span></h2>
+    <div class="container intro-grid">
+      <div data-reveal>
+        <span class="kicker">О клубе</span>
+        <h2 class="display">Клуб, собранный<br>вокруг <span class="hl">игры</span></h2>
       </div>
-      <div class="grid-4">
-        <div class="card reveal">
-          <div class="icon">⚡</div>
-          <h3>Мощное железо</h3>
-          <p>Процессоры Ryzen 9600X и свежие видеокарты. Игры идут на высоких настройках без фризов и лагов.</p>
-        </div>
-        <div class="card reveal">
-          <div class="icon">🖥️</div>
-          <h3>Мониторы ASUS</h3>
-          <p>Экраны с частотой 280 и 310 Гц. Каждый кадр виден — идеально для шутеров и киберспорта.</p>
-        </div>
-        <div class="card reveal">
-          <div class="icon">🎧</div>
-          <h3>Чистая периферия</h3>
-          <p>Свежие клавиатуры, мыши и наушники. Всё проверяем после каждого гостя.</p>
-        </div>
-        <div class="card reveal">
-          <div class="icon">🤝</div>
-          <h3>Залы под компанию</h3>
-          <p>Пять залов Bootcamp, зоны Duo и Trio. Можно прийти одному или занять зал своей командой.</p>
-        </div>
+      <div class="intro-side" data-reveal style="--d: 120ms">
+        <p class="lead">Intrax — это не только мощные компьютеры. Это тишина зала перед матчем, любимая игра без фризов и команда, которая играет рядом.</p>
+        <p class="lead">Мы работаем круглосуточно: заходите на час после учёбы или оставайтесь на всю ночь.</p>
+        <a href="about.html" class="link-arrow">Узнать о клубе <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a>
       </div>
     </div>
   </section>
 
-  <section class="section" style="padding-top: 10px;">
+  <section class="section section--flush-top">
     <div class="container">
-      <div class="section-head">
-        <div class="section-label">Форматы</div>
-        <h2>Выбери свой <span class="accent">формат</span></h2>
+      <div class="s-head">
+        <div data-reveal>
+          <span class="kicker">Форматы</span>
+          <h2 class="display">Пространство<br>под <span class="hl">твою команду</span></h2>
+        </div>
+        <p class="lead" data-reveal style="--d: 120ms">Отдельные залы для сквадов и уютные зоны на двоих или троих.</p>
       </div>
-      <div class="grid-3">
-        <article class="zone-card reveal">
-          <div class="thumb">
-            <img src="assets/img/bootcamp.svg" alt="Зал Bootcamp в Intrax">
-            <span class="zone-tag">Bootcamp</span>
-          </div>
+      <div class="formats">
+        <article class="zone-feature" data-reveal>
+          <figure class="figure">
+            <img src="assets/img/bootcamp.webp" alt="Зал Bootcamp компьютерного клуба Intrax" width="1000" height="743" loading="lazy">
+          </figure>
           <div class="zone-body">
+            <span class="zone-tag">01 — Bootcamp</span>
             <h3>Bootcamp</h3>
-            <p>Пять отдельных залов для команды. Закрытое пространство, где вас никто не отвлекает.</p>
-            <ul>
-              <li>5 залов разного размера</li>
-              <li>Идеально для сквадов и турниров</li>
-              <li>Своя атмосфера и звук</li>
+            <p>Пять отдельных залов для команды. Закрытое пространство, где вас не отвлекает шум общего зала.</p>
+            <ul class="zone-specs">
+              <li><span>Залов</span><span>5</span></li>
+              <li><span>Для кого</span><span>Сквады и турниры</span></li>
+              <li><span>Железо</span><span>Ryzen 5 9600X</span></li>
             </ul>
-            <a href="zones.html" class="btn btn-ghost btn-sm">Подробнее</a>
+            <a href="zones.html#bootcamp" class="link-arrow">Смотреть зал <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a>
           </div>
         </article>
-        <article class="zone-card reveal">
-          <div class="thumb">
-            <img src="assets/img/duo.svg" alt="Зона Duo в Intrax">
-            <span class="zone-tag">Duo</span>
-          </div>
+        <article class="zone-tile" data-reveal>
+          <img src="assets/img/duo.webp" alt="Зона Duo в клубе Intrax" width="1000" height="743" loading="lazy">
           <div class="zone-body">
+            <span class="zone-tag">02 — Duo</span>
             <h3>Duo</h3>
-            <p>Уютная зона на двоих. Приходи с другом или второй половинкой и играйте рядом.</p>
-            <ul>
-              <li>Два места рядом</li>
-              <li>Комфортные кресла</li>
-              <li>Мониторы ASUS 280/310 Гц</li>
-            </ul>
-            <a href="zones.html" class="btn btn-ghost btn-sm">Подробнее</a>
+            <p>Два места рядом для друга или второй половинки.</p>
+            <a href="zones.html#duo" class="link-arrow">Смотреть зону <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a>
           </div>
         </article>
-        <article class="zone-card reveal">
-          <div class="thumb">
-            <img src="assets/img/trio.svg" alt="Зона Trio в Intrax">
-            <span class="zone-tag">Trio</span>
-          </div>
+        <article class="zone-tile" data-reveal style="--d: 120ms">
+          <img src="assets/img/trio.webp" alt="Зона Trio в клубе Intrax" width="1000" height="743" loading="lazy">
           <div class="zone-body">
+            <span class="zone-tag">03 — Trio</span>
             <h3>Trio</h3>
-            <p>Зона на троих. Собери мини-команду и займите места в одном пространстве.</p>
-            <ul>
-              <li>Три места рядом</li>
-              <li>Отлично для кооператива</li>
-              <li>Мощные ПК на Ryzen 9600X</li>
-            </ul>
-            <a href="zones.html" class="btn btn-ghost btn-sm">Подробнее</a>
+            <p>Три места в одном пространстве для мини-команды.</p>
+            <a href="zones.html#trio" class="link-arrow">Смотреть зону <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a>
           </div>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section class="section section--panel">
+    <div class="container">
+      <div class="s-head">
+        <div data-reveal>
+          <span class="kicker">Почему Intrax</span>
+          <h2 class="display">Всё для игры<br><span class="hl">без компромиссов</span></h2>
+        </div>
+      </div>
+      <div class="rows">
+        <div class="row" data-reveal>
+          <span class="num">01</span>
+          <h3>Мощное железо</h3>
+          <p>Процессоры Ryzen 5 9600X и современные видеокарты. Игры идут на высоких настройках без фризов и просадок.</p>
+        </div>
+        <div class="row" data-reveal>
+          <span class="num">02</span>
+          <h3>Мониторы ASUS 280/310 Гц</h3>
+          <p>Высокая частота обновления. В шутерах и киберспортивных дисциплинах виден каждый кадр.</p>
+        </div>
+        <div class="row" data-reveal>
+          <span class="num">03</span>
+          <h3>Чистая периферия</h3>
+          <p>Игровые клавиатуры, мыши и наушники. Всё проверяем и приводим в порядок после каждого гостя.</p>
+        </div>
+        <div class="row" data-reveal>
+          <span class="num">04</span>
+          <h3>Залы под компанию</h3>
+          <p>Пять залов Bootcamp и зоны Duo и Trio. Приходите один или занимайте пространство своей командой.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="showcase">
+    <img src="assets/img/gear.webp" alt="Игровое место Intrax: монитор ASUS, клавиатура, мышь и системный блок" width="1000" height="743" loading="lazy" data-parallax="32">
+    <div class="container showcase-inner">
+      <span class="kicker">Железо</span>
+      <h2>280/310 Гц.<br>Каждый кадр <span class="stroke">важен</span></h2>
+      <p>Ryzen 5 9600X и мониторы ASUS с частотой 280 и 310 Гц. Отклик, который чувствуешь в первом же раунде.</p>
+      <div class="showcase-meta">
+        <span>Ryzen 5 9600X</span>
+        <span>ASUS 280 / 310 Гц</span>
+        <span>Игровая периферия</span>
+      </div>
+      <a href="zones.html#hardware" class="btn btn-ghost">Характеристики <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a>
     </div>
   </section>
 
   <section class="section">
     <div class="container">
-      <div class="banner reveal">
-        <div>
-          <h2>Готов зайти в игру?</h2>
-          <p>Напиши в WhatsApp — подскажем свободные места, залы и актуальные цены. Работаем круглосуточно.</p>
+      <div class="s-head">
+        <div data-reveal>
+          <span class="kicker">Отзывы</span>
+          <h2 class="display">Говорят <span class="hl">гости</span></h2>
         </div>
-        <a href="https://wa.me/77476287708" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Написать в WhatsApp</a>
+        <p class="lead" data-reveal style="--d: 120ms"><strong style="color: var(--text)">4.7 из 5</strong> — средняя оценка клуба в 2ГИС по отзывам гостей.</p>
+      </div>
+      <div class="reviews">
+        <div class="review-main" data-reveal>
+          <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <blockquote>«Отличный клуб! Мощное железо, все игры летают на ультрах без фризов, периферия свежая и чистая».</blockquote>
+          <div class="review-cite">Амангельды · 2ГИС</div>
+        </div>
+        <div class="review-side" data-reveal style="--d: 120ms">
+          <div class="review">
+            <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p>«Лучшие компы в Талдыкоргане. Атмосфера топ, персонал помогает».</p>
+            <div class="who">Максат · 2ГИС</div>
+          </div>
+          <div class="review">
+            <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p>«Всё отлично. ФПС дерзкий, скидка классная, интерьер бомба. Всем советую».</p>
+            <div class="who">Гость клуба · 2ГИС</div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section" style="padding-top: 0;">
-    <div class="container">
-      <div class="section-head">
-        <div class="section-label">Отзывы</div>
-        <h2>Что говорят <span class="accent">гости</span></h2>
+  <section class="cta">
+    <div class="cta-bg">
+      <img src="assets/img/lounge.webp" alt="" width="1200" height="648" loading="lazy" data-parallax="22">
+    </div>
+    <div class="container cta-inner">
+      <div data-reveal>
+        <span class="kicker">Бронирование</span>
+        <h2>Готов зайти<br>в игру?</h2>
+        <p>Напишите в WhatsApp — подскажем свободные места, залы и актуальные цены. Работаем круглосуточно.</p>
       </div>
-      <div class="grid-3">
-        <div class="review reveal">
-          <div class="stars">★★★★★</div>
-          <p>«Отличный клуб! Мощное железо, все игры летают на ультрах без фризов, периферия свежая и чистая».</p>
-          <div class="who">Амангельды · 2ГИС</div>
-        </div>
-        <div class="review reveal">
-          <div class="stars">★★★★★</div>
-          <p>«Лучшие компы в Талдыкоргане. Атмосфера топ, персонал помогает».</p>
-          <div class="who">Максат · 2ГИС</div>
-        </div>
-        <div class="review reveal">
-          <div class="stars">★★★★★</div>
-          <p>«Всё отлично. ФПС дерзкий, скидка классная, интерьер бомба. Всем советую».</p>
-          <div class="who">Гость клуба · 2ГИС</div>
-        </div>
+      <div class="cta-actions" data-reveal style="--d: 120ms">
+        <a href="https://wa.me/77476287708" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Написать в WhatsApp <svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a>
+        <a href="contacts.html" class="btn btn-ghost btn-lg">Контакты</a>
       </div>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <a href="index.html" class="logo" style="margin-bottom: 14px;">INTRAX<span>.</span></a>
-        <p>Компьютерный клуб в Талдыкоргане. Мощное железо, пять залов Bootcamp, зоны Duo и Trio. Работаем круглосуточно.</p>
-      </div>
-      <div>
-        <h4>Разделы</h4>
-        <a href="about.html">О клубе</a>
-        <a href="zones.html">Залы и железо</a>
-        <a href="prices.html">Цены</a>
-        <a href="contacts.html">Контакты</a>
-      </div>
-      <div>
-        <h4>Контакты</h4>
-        <a href="https://wa.me/77476287708" target="_blank" rel="noopener">+7 747 628 77 08</a>
-        <a href="https://instagram.com/intrax.tdk" target="_blank" rel="noopener">Instagram @intrax.tdk</a>
-        <span>ул. Акын Сара, 122а, Талдыкорган</span>
-        <span>Круглосуточно, 24/7</span>
-      </div>
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a href="index.html" class="brand" aria-label="Intrax — на главную">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="5" height="20" fill="currentColor"/><path d="M16.5 6.5 27.5 25.5M27.5 6.5 16.5 25.5" fill="none" stroke="#2f7cff" stroke-width="5"/></svg>
+        <span class="brand-text">INTRAX<small>CLUB · TDK</small></span>
+      </a>
+      <p>Компьютерный клуб в Талдыкоргане. Мощное железо, пять залов Bootcamp, зоны Duo и Trio. Работаем круглосуточно.</p>
     </div>
-    <div class="footer-bottom">
-      <span>© <span data-year>2027</span> Intrax. Компьютерный клуб, Талдыкорган.</span>
-      <span>Сделано с любовью к играм 🎮</span>
+    <div class="footer-col">
+      <h4>Разделы</h4>
+      <a href="about.html">О клубе</a>
+      <a href="zones.html">Залы и железо</a>
+      <a href="prices.html">Цены</a>
+      <a href="contacts.html">Контакты</a>
+    </div>
+    <div class="footer-col">
+      <h4>Контакты</h4>
+      <a href="tel:+77476287708" class="strong">+7 747 628 77 08</a>
+      <a href="https://wa.me/77476287708" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://instagram.com/intrax.tdk" target="_blank" rel="noopener">Instagram @intrax.tdk</a>
+      <a href="https://2gis.kz/almaty/firm/70000001119420293" target="_blank" rel="noopener">Intrax в 2ГИС</a>
+    </div>
+    <div class="footer-col">
+      <h4>Адрес и режим</h4>
+      <span>ул. Акын Сара, 122а</span>
+      <span>Талдыкорган</span>
+      <span class="strong">Круглосуточно, 24/7</span>
     </div>
   </div>
+  <div class="footer-mark" aria-hidden="true">INTRAX</div>
+  <div class="container footer-bottom">
+    <span>© <span data-year>2027</span> Intrax Club · Талдыкорган</span>
+    <span>Акын Сара, 122а · 24/7</span>
+  </div>
 </footer>
+
+<div class="mobile-bar">
+  <a href="https://wa.me/77476287708" class="btn btn-primary" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="tel:+77476287708" class="btn btn-ghost">Позвонить</a>
+</div>
 <script src="js/main.js"></script>
 </body>
 </html>
