@@ -9,8 +9,12 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
       - name: Download updated files
         run: |
           set -e
@@ -33,5 +37,6 @@ jobs:
           git config user.name "Freebuff"
           git config user.email "noreply@freebuff.com"
           git add -A
-          git commit -m "feat: add real club photos" || echo "no changes"
-          git push
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "feat: add real club photos"
+          git push origin HEAD:main
