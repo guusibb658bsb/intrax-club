@@ -1,0 +1,37 @@
+name: sync-content
+on:
+  push:
+    paths:
+      - '.github/workflows/sync.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download updated files
+        run: |
+          set -e
+          mkdir -p assets/img
+          curl -fsSL https://paste.rs/zC44R -o index.html
+          curl -fsSL https://paste.rs/embe3 -o about.html
+          curl -fsSL https://paste.rs/WoVl3 -o zones.html
+          curl -fsSL https://paste.rs/C2Njr -o prices.html
+          curl -fsSL https://paste.rs/TiqVS -o contacts.html
+          curl -fsSL https://paste.rs/DdSGM -o assets/img/about.webp
+          curl -fsSL https://paste.rs/cURZM -o assets/img/cta.webp
+          curl -fsSL https://paste.rs/6ai0y -o assets/img/formats-bootcamp.webp
+          curl -fsSL https://paste.rs/IbSoI -o assets/img/formats-duo.webp
+          curl -fsSL https://paste.rs/7K51h -o assets/img/formats-trio.webp
+          curl -fsSL https://paste.rs/LEyzc -o assets/img/hero.webp
+          curl -fsSL https://paste.rs/BBLow -o assets/img/showcase.webp
+          curl -fsSL https://paste.rs/PTJBx -o assets/img/zones-hardware.webp
+      - name: Commit
+        run: |
+          git config user.name "Freebuff"
+          git config user.email "noreply@freebuff.com"
+          git add -A
+          git commit -m "feat: add real club photos" || echo "no changes"
+          git push
